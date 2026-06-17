@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.wf/
+*.log
+
+# Real recorded data is NOT published. The test fixture is a slice of a real
+# vessel bag (camera frames, GPS, telemetry) — regenerate it locally with the
+# command in test/fixtures/README.md. Never commit the multi-GB source bag.
+*.mcap
+/run_*/
+public/

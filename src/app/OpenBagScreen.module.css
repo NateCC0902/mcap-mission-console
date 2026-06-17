@@ -1,0 +1,128 @@
+.screen {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-radial);
+  padding: 24px;
+}
+
+.card {
+  width: min(520px, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  padding: 40px 36px;
+  background: var(--card-body-grad);
+  border: 1px solid var(--border-card);
+  border-radius: var(--r-card);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--text-1);
+  margin: 0;
+}
+.usv {
+  color: var(--cyan);
+}
+.lead {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-2);
+  margin: 0;
+}
+
+.dropzone {
+  width: 100%;
+  padding: 28px;
+  border: 1.5px dashed var(--border-control);
+  border-radius: 12px;
+  background: var(--inset-bg);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+.dropzone:hover,
+.dropActive {
+  border-color: var(--cyan);
+  background: rgba(34, 211, 238, 0.05);
+}
+.dropTitle {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text-1b);
+}
+.dropSub {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-3b);
+  margin-top: 4px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+.primary,
+.secondary {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 9px 18px;
+  border-radius: var(--r-btn);
+  cursor: pointer;
+}
+.primary {
+  border: none;
+  color: #06121e;
+  background: linear-gradient(180deg, #22d3ee, #0e9bb5);
+  box-shadow: 0 4px 14px rgba(34, 211, 238, 0.3);
+}
+.secondary {
+  background: var(--btn-bg);
+  border: 1px solid var(--border-control);
+  color: var(--text-value);
+}
+.secondary:hover {
+  background: var(--btn-hover-bg);
+}
+
+.opening {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--cyan);
+  padding: 12px;
+}
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(34, 211, 238, 0.25);
+  border-top-color: var(--cyan);
+  border-radius: 50%;
+  animation: sweep 0.8s linear infinite;
+}
+
+.note {
+  font-size: 11px;
+  color: var(--text-3b);
+  margin: 0;
+  line-height: 1.5;
+}
+.error {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  background: rgba(248, 113, 113, 0.07);
+  border-radius: 10px;
+  color: var(--red-text);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}

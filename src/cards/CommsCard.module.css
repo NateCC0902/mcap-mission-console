@@ -1,0 +1,200 @@
+/* Comms / Link card layout (panel-spec §4.9). Wi-Fi is the only real link in
+   the bag; LTE has no topic and renders greyed n/a. */
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+/* ---- active uplink card --------------------------------------------- */
+.uplink {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  background: var(--inset-bg);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--r-inset);
+  padding: 10px 12px;
+}
+.uplinkMid {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.uplinkTop {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.uplinkName {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--text-1b);
+}
+.pill {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  background: var(--green);
+  color: #06121e;
+  padding: 2px 7px;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+.uplinkSub {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-3);
+}
+.uplinkRtt {
+  text-align: right;
+  flex-shrink: 0;
+}
+.rttVal {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  color: var(--cyan);
+}
+.rttUnit {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--text-3);
+  letter-spacing: 0.5px;
+}
+
+/* ---- two link cards ------------------------------------------------- */
+.links {
+  display: flex;
+  gap: 9px;
+}
+.link {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  position: relative;
+  background: var(--inset-bg);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--r-inset);
+  padding: 9px 11px 9px 13px;
+  overflow: hidden;
+}
+.linkBar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+}
+.linkInactive {
+  opacity: 0.45;
+}
+.linkIcon {
+  flex-shrink: 0;
+  color: var(--text-3);
+  display: flex;
+}
+.linkMid {
+  flex: 1;
+  min-width: 0;
+}
+.linkName {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--text-1b);
+  white-space: nowrap;
+}
+.linkSsid {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.linkRight {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+}
+.linkRssi {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-value);
+  white-space: nowrap;
+}
+
+/* ---- bottom row: down / up / signal chart --------------------------- */
+.bottom {
+  display: flex;
+  gap: 9px;
+  align-items: stretch;
+}
+.thru {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background: var(--inset-bg);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--r-inset);
+  padding: 8px 11px;
+  min-width: 78px;
+}
+.thruLabel {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--text-3);
+  text-transform: uppercase;
+}
+.thruVal {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.thruUnit {
+  font-size: 9px;
+  color: var(--text-3);
+}
+.chart {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background: var(--inset-bg);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--r-inset);
+  padding: 8px 11px 6px;
+}
+.chartHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.chartLabel {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--text-3);
+  text-transform: uppercase;
+}
+.chartVal {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--green);
+}
+.chartBody {
+  flex: 1;
+  min-height: 0;
+}

@@ -1,0 +1,141 @@
+/* Shared card chrome + primitives (panel-spec §4). */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card-body-grad);
+  border: 1px solid var(--border-card);
+  border-radius: var(--r-card);
+  overflow: hidden;
+  min-height: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border-primary);
+  background: var(--card-header-grad);
+}
+
+.iconTile {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.titleBlock {
+  flex: 1;
+  min-width: 0;
+}
+.title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 13.5px;
+  color: var(--text-1b);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.subtitle {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-3b);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topicChip {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-3b);
+  background: var(--inset-bg);
+  border: 1px solid var(--border-card);
+  padding: 3px 7px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding: 13px;
+}
+
+/* ---- StatTile -------------------------------------------------------- */
+.statTile {
+  background: var(--inset-bg);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--r-inset);
+  padding: 9px 11px;
+  min-width: 0;
+}
+.statLabel {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--text-3);
+  text-transform: uppercase;
+}
+.statValue {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--text-value);
+  margin-top: 3px;
+  white-space: nowrap;
+}
+.statUnit {
+  font-size: 10px;
+  color: var(--text-3);
+}
+
+/* ---- MeterBar -------------------------------------------------------- */
+.meterRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.meterLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-3);
+  width: 38px;
+  flex-shrink: 0;
+}
+.meterTrack {
+  flex: 1;
+  background: var(--track-bg);
+  border-radius: var(--r-bar);
+  overflow: hidden;
+}
+.meterFill {
+  height: 100%;
+  border-radius: var(--r-bar);
+  transition: width 0.12s linear;
+}
+.meterValue {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  min-width: 44px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* ---- empty / n/a state ---------------------------------------------- */
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}

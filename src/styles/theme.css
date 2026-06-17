@@ -1,0 +1,164 @@
+/* ============================================================================
+ * Global theme tokens — ported verbatim from panel-spec.md §1.
+ * The authoritative visual contract. Exact hex; do not invent colours.
+ * ==========================================================================*/
+
+:root {
+  /* --- Surfaces -------------------------------------------------------- */
+  --bg-base: #060c16;
+  --bg-radial: radial-gradient(1200px 600px at 70% -10%, #0c1a2e, #060c16 60%);
+  --header-grad: linear-gradient(180deg, #0b1626, #080f1c);
+  --sidebar-bg: #080f1c;
+  --footer-grad: linear-gradient(180deg, #0a1322, #080f1c);
+  --card-body-grad: linear-gradient(180deg, #0c1525, #0a1120);
+  --card-header-grad: linear-gradient(180deg, #0e1626, #0b1322);
+  --inset-bg: #0a1322;
+  --inset-bg-alt: #0a1120;
+  --row-hover-bg: #0e1a2c;
+  --btn-bg: #0e1a2c;
+  --chip-inactive-bg: #0c1626;
+  --btn-hover-bg: #13233a;
+  --btn-hover-bg-alt: #13223a;
+  --track-bg: #13243a;
+  --viz-dark-1: #070e1a;
+  --viz-dark-2: #0a1626;
+
+  /* --- Borders -------------------------------------------------------- */
+  --border-primary: #13243a;
+  --border-card: #16283f;
+  --border-control: #1c3047;
+  --scrollbar-thumb: #1c3047;
+  --scrollbar-thumb-hover: #284564;
+
+  /* --- Text tiers ----------------------------------------------------- */
+  --text-1: #f0f7fc; /* brightest titles */
+  --text-1b: #eaf3fb; /* card titles */
+  --text-body: #dce8f5; /* body default */
+  --text-value: #cfe0ee; /* readout values */
+  --text-2: #7d93ad; /* mid */
+  --text-2b: #8095ad;
+  --text-3: #56697f; /* muted labels */
+  --text-3b: #5b6f86; /* subtitles */
+  --text-4: #42566b; /* faint */
+  --text-4b: #3a4f63;
+  --text-4c: #32465c;
+  --text-4d: #3a4a5c;
+
+  /* --- Accent palette (semantic) -------------------------------------- */
+  --cyan: #22d3ee; /* primary accent */
+  --cyan-light: #67e8f9;
+  --cyan-marker: #a5f3fc;
+  --cyan-overlay: #9fd8e6;
+  --teal: #2dd4bf;
+  --green: #34d399;
+  --green-light: #6ee7b7;
+  --amber: #fbbf24;
+  --red: #f87171;
+  --red-text: #f3b0b0;
+  --violet: #a78bfa;
+  --violet-light: #c4b5fd;
+  --blue: #60a5fa;
+  --orange: #fb923c;
+  --pink: #f472b6;
+  --slate: #94a3b8;
+
+  /* --- Lidar height ramp + special fills ------------------------------ */
+  --ramp-water: #1f8fb0;
+  --ramp-1: #22d3ee;
+  --ramp-2: #2dd4bf;
+  --ramp-3: #34d399;
+  --ramp-tall: #fbbf24;
+  --seabed-fill: rgba(122, 86, 56, 0.4);
+  --seabed-line: #e8b07a;
+  --horizon-sky: #2a6da8;
+  --horizon-ground: #7a5638;
+  --horizon-line: #eaf3fb;
+
+  /* --- Fonts ---------------------------------------------------------- */
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* --- Radii ---------------------------------------------------------- */
+  --r-card: 14px;
+  --r-inset: 9px;
+  --r-inset-sm: 8px;
+  --r-chip: 7px;
+  --r-btn: 8px;
+  --r-bar: 4px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-base);
+  color: var(--text-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg-radial);
+}
+
+/* --- Scrollbars ------------------------------------------------------- */
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 6px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* --- Keyframes (panel-spec §1) ---------------------------------------- */
+@keyframes sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes recpulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+@keyframes scan {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(2000%);
+  }
+}
+
+/* Shared utility: mono numeric readouts */
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}

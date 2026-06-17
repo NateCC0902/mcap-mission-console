@@ -1,0 +1,109 @@
+.header {
+  height: 60px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 18px;
+  border-bottom: 1px solid var(--border-primary);
+  background: var(--header-grad);
+}
+
+.logoGroup {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-1);
+}
+.usv {
+  color: var(--cyan);
+}
+.subtitle {
+  font-size: 10.5px;
+  color: var(--text-3b);
+}
+
+.fileChip,
+.commsChip {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--inset-bg);
+  border: 1px solid var(--border-card);
+  border-radius: var(--r-inset);
+  padding: 6px 12px;
+}
+.fileName {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-value);
+}
+.fileMeta {
+  font-size: 9.5px;
+  color: var(--text-3b);
+}
+
+.spacer {
+  flex: 1;
+}
+
+.commsChip {
+  padding: 5px 11px;
+}
+.commsActive {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-value);
+}
+.commsRssi {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--text-3b);
+}
+
+.missionGroup {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.missionTime {
+  text-align: right;
+  font-family: var(--font-mono);
+}
+.missionLabel {
+  font-size: 9px;
+  color: var(--text-3);
+  letter-spacing: 1px;
+}
+.missionValue {
+  font-size: 14px;
+  color: var(--cyan);
+}
+
+.recBadge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 11px;
+  background: rgba(248, 113, 113, 0.08);
+  border: 1px solid rgba(248, 113, 113, 0.25);
+  border-radius: var(--r-btn);
+}
+.recDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--red);
+  animation: recpulse 1.6s infinite;
+}
+.recText {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--red-text);
+  letter-spacing: 1.5px;
+}

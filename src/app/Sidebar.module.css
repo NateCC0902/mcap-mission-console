@@ -1,0 +1,131 @@
+.sidebar {
+  width: 272px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border-primary);
+  background: var(--sidebar-bg);
+}
+
+.filterBlock {
+  padding: 14px 16px 10px;
+}
+.sectionTitle {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--text-3);
+  margin-bottom: 10px;
+}
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chip {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 5px 11px;
+  border-radius: var(--r-chip);
+  background: var(--chip-inactive-bg);
+  border: 1px solid var(--border-card);
+  color: var(--text-2);
+  cursor: pointer;
+}
+.chip:hover {
+  background: var(--btn-hover-bg-alt);
+}
+.chipActive {
+  background: rgba(34, 211, 238, 0.12);
+  border-color: rgba(34, 211, 238, 0.3);
+  color: var(--cyan-light);
+}
+
+.rowList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px 10px 16px;
+}
+.groupHeader {
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--text-4);
+  padding: 12px 6px 6px;
+}
+
+.row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: var(--r-inset);
+  cursor: pointer;
+  margin-bottom: 2px;
+}
+.row:hover {
+  background: var(--row-hover-bg);
+}
+.activeBar {
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  border-radius: 3px;
+  background: var(--cyan);
+}
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.rowIcon {
+  display: flex;
+  flex-shrink: 0;
+}
+.rowLabelBlock {
+  flex: 1;
+  min-width: 0;
+}
+.rowLabel {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-body);
+}
+.rowSub {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-3);
+}
+
+.footer {
+  padding: 11px 16px;
+  border-top: 1px solid var(--border-primary);
+}
+.statusLine {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-3b);
+}
+.footDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 6px var(--green);
+}
+.hintLine {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 7px;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--text-4b);
+}
